@@ -1,0 +1,21 @@
+{
+  "default_model": "Doubao-Seed-1.6-0615",
+  "models": [
+    {
+      "name": "Doubao-Seed-1.6-0615",
+      "provider": "doubao",
+      "base_url": "https://wishub-x6.ctyun.cn/v1",
+      "api_key": "49c6e1ba9245463e8109fd4f29c48e8e",
+      "context_length": 8192,
+      "supports_vision": false,
+      "supports_audio": false
+    }
+  ],
+  "providers": [
+    {
+      "name": "doubao",
+      "base_url": "https://wishub-x6.ctyun.cn/v1",
+      "api_key": "49c6e1ba9245463e8109fd4f29c48e8e"
+    }
+  ]
+}

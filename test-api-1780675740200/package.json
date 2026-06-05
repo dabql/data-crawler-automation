@@ -1,0 +1,13 @@
+{
+  "name": "automation-test-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test-api.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "axios": "^1.6.0",
+    "mysql2": "^3.6.0"
+  }
+}
